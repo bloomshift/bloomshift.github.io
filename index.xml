@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>BloomShift</title>
+    <link>https://www.bloomshift.com/</link>
+    <description>Recent content on BloomShift</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 01 Jul 2026 10:00:00 -0400</lastBuildDate>
+    <atom:link href="https://www.bloomshift.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pipedrive</title>
+      <link>https://www.bloomshift.com/services/pipedrive/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/services/pipedrive/</guid>
+      <description>[PLACEHOLDER: service meta description]</description>
+    </item>
+    <item>
+      <title>Asana</title>
+      <link>https://www.bloomshift.com/services/asana/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/services/asana/</guid>
+      <description>[PLACEHOLDER: service meta description]</description>
+    </item>
+    <item>
+      <title>Make.com</title>
+      <link>https://www.bloomshift.com/services/make/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/services/make/</guid>
+      <description>[PLACEHOLDER: service meta description]</description>
+    </item>
+    <item>
+      <title>Clay</title>
+      <link>https://www.bloomshift.com/services/clay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/services/clay/</guid>
+      <description>[PLACEHOLDER: service meta description]</description>
+    </item>
+    <item>
+      <title>[PLACEHOLDER: first post title]</title>
+      <link>https://www.bloomshift.com/blog/welcome-to-the-bloomshift-blog/</link>
+      <pubDate>Wed, 01 Jul 2026 10:00:00 -0400</pubDate>
+      <guid>https://www.bloomshift.com/blog/welcome-to-the-bloomshift-blog/</guid>
+      <description>[PLACEHOLDER: first post description]</description>
+    </item>
+    <item>
+      <title>[PLACEHOLDER: second post title]</title>
+      <link>https://www.bloomshift.com/blog/placeholder-second-post/</link>
+      <pubDate>Wed, 01 Jul 2026 09:00:00 -0400</pubDate>
+      <guid>https://www.bloomshift.com/blog/placeholder-second-post/</guid>
+      <description>[PLACEHOLDER: second post description]</description>
+    </item>
+    <item>
+      <title>[PLACEHOLDER: lead magnet title — e.g. Free automation audit]</title>
+      <link>https://www.bloomshift.com/free-automation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/free-automation/</guid>
+      <description>[PLACEHOLDER: lead magnet meta description]</description>
+    </item>
+    <item>
+      <title>[PLACEHOLDER: webinar title]</title>
+      <link>https://www.bloomshift.com/webinar/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/webinar/</guid>
+      <description>[PLACEHOLDER: webinar meta description]</description>
+    </item>
+    <item>
+      <title>Frequently Asked Questions</title>
+      <link>https://www.bloomshift.com/faq/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.bloomshift.com/faq/</guid>
+      <description>[PLACEHOLDER: FAQ meta description]</description>
+    </item>
+  </channel>
+</rss>
