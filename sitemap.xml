@@ -2,40 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.bloomshift.com/services/pipedrive/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/services/pipedrive/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/services/asana/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/services/asana/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/services/make/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/services/make/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/services/clay/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/services/clay/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/blog/welcome-to-the-bloomshift-blog/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/blog/welcome-to-the-bloomshift-blog/</loc>
     <lastmod>2026-07-01T10:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/blog/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/blog/</loc>
     <lastmod>2026-07-01T10:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/</loc>
     <lastmod>2026-07-01T10:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/tags/placeholder/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/tags/placeholder/</loc>
     <lastmod>2026-07-01T10:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/tags/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/tags/</loc>
     <lastmod>2026-07-01T10:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/blog/placeholder-second-post/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/blog/placeholder-second-post/</loc>
     <lastmod>2026-07-01T09:00:00-04:00</lastmod>
   </url><url>
-    <loc>https://www.bloomshift.com/free-automation/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/free-automation/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/webinar/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/webinar/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/categories/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/about/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/faq/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/categories/</loc>
   </url><url>
-    <loc>https://www.bloomshift.com/services/</loc>
+    <loc>https://502-iguana-bloom.netlify.app/faq/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/privacy-policy/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/refund-policy/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/services/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/start-a-project/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/terms-and-conditions/</loc>
+  </url><url>
+    <loc>https://502-iguana-bloom.netlify.app/work/</loc>
   </url>
 </urlset>

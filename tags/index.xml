@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</title>
-    <link>https://www.bloomshift.com/tags/</link>
+    <link>https://502-iguana-bloom.netlify.app/tags/</link>
     <description>Recent content in Tags on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 01 Jul 2026 10:00:00 -0400</lastBuildDate>
-    <atom:link href="https://www.bloomshift.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://502-iguana-bloom.netlify.app/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Placeholder</title>
-      <link>https://www.bloomshift.com/tags/placeholder/</link>
+      <link>https://502-iguana-bloom.netlify.app/tags/placeholder/</link>
       <pubDate>Wed, 01 Jul 2026 10:00:00 -0400</pubDate>
-      <guid>https://www.bloomshift.com/tags/placeholder/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/tags/placeholder/</guid>
       <description></description>
     </item>
   </channel>

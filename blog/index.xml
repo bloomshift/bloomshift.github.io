@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Blog on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</title>
-    <link>https://www.bloomshift.com/blog/</link>
+    <link>https://502-iguana-bloom.netlify.app/blog/</link>
     <description>Recent content in Blog on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 01 Jul 2026 10:00:00 -0400</lastBuildDate>
-    <atom:link href="https://www.bloomshift.com/blog/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://502-iguana-bloom.netlify.app/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[PLACEHOLDER: first post title]</title>
-      <link>https://www.bloomshift.com/blog/welcome-to-the-bloomshift-blog/</link>
+      <link>https://502-iguana-bloom.netlify.app/blog/welcome-to-the-bloomshift-blog/</link>
       <pubDate>Wed, 01 Jul 2026 10:00:00 -0400</pubDate>
-      <guid>https://www.bloomshift.com/blog/welcome-to-the-bloomshift-blog/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/blog/welcome-to-the-bloomshift-blog/</guid>
       <description>[PLACEHOLDER: first post description]</description>
     </item>
     <item>
       <title>[PLACEHOLDER: second post title]</title>
-      <link>https://www.bloomshift.com/blog/placeholder-second-post/</link>
+      <link>https://502-iguana-bloom.netlify.app/blog/placeholder-second-post/</link>
       <pubDate>Wed, 01 Jul 2026 09:00:00 -0400</pubDate>
-      <guid>https://www.bloomshift.com/blog/placeholder-second-post/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/blog/placeholder-second-post/</guid>
       <description>[PLACEHOLDER: second post description]</description>
     </item>
   </channel>

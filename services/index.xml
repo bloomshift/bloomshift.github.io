@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Services on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</title>
-    <link>https://www.bloomshift.com/services/</link>
-    <description>Recent content in Services on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</description>
+    <title>Services — BloomShift on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</title>
+    <link>https://502-iguana-bloom.netlify.app/services/</link>
+    <description>Recent content in Services — BloomShift on BloomShift™ | Asana, Pipedrive, Make.com &amp; Clay Consulting</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://www.bloomshift.com/services/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://502-iguana-bloom.netlify.app/services/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Pipedrive</title>
-      <link>https://www.bloomshift.com/services/pipedrive/</link>
+      <link>https://502-iguana-bloom.netlify.app/services/pipedrive/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.bloomshift.com/services/pipedrive/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/services/pipedrive/</guid>
       <description>BloomShift configures Pipedrive so every lead has a next step and every stage has a trigger — a CRM your sales team actually keeps up to date.</description>
     </item>
     <item>
       <title>Asana</title>
-      <link>https://www.bloomshift.com/services/asana/</link>
+      <link>https://502-iguana-bloom.netlify.app/services/asana/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.bloomshift.com/services/asana/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/services/asana/</guid>
       <description>BloomShift builds Asana systems that make every project, deadline, and owner visible — so work stops living in Slack threads and inboxes.</description>
     </item>
     <item>
       <title>Make.com</title>
-      <link>https://www.bloomshift.com/services/make/</link>
+      <link>https://502-iguana-bloom.netlify.app/services/make/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.bloomshift.com/services/make/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/services/make/</guid>
       <description>BloomShift uses Make to connect your tools and automate the busywork, so data flows between your apps without anyone copying it by hand.</description>
     </item>
     <item>
       <title>Clay</title>
-      <link>https://www.bloomshift.com/services/clay/</link>
+      <link>https://502-iguana-bloom.netlify.app/services/clay/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.bloomshift.com/services/clay/</guid>
+      <guid>https://502-iguana-bloom.netlify.app/services/clay/</guid>
       <description>BloomShift implements Clay to enrich contacts, score prospects, and feed qualified leads straight into your pipeline.</description>
     </item>
   </channel>
